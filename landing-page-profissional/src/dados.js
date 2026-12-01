@@ -21,7 +21,7 @@ export const menu = [
 ];
 
 export const servicos = [
-  { id: 1, nome: "Criação de sites", descricao: "Páginas simples, rápidas e que funcionam bem no celular." },
+  { id: 1, nome: "Criação de sites", descricao: "Páginas simples, rápidas e que funcionam." },
   { id: 2, nome: "Manutenção de computadores", descricao: "Limpeza, formatação, instalação de programas e upgrades." },
   { id: 3, nome: "Redes", descricao: "Configuração de Wi-Fi, roteadores e cabeamento básico." },
   { id: 4, nome: "Suporte técnico", descricao: "Ajuda com programas, dispositivos e dúvidas do dia a dia." },
